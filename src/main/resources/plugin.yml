@@ -1,0 +1,4 @@
+name: ArenaHunt
+version: '0.1-alpha'
+main: com.saratoga.arenaHunt.ArenaHunt
+api-version: '1.21'
