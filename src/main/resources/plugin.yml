@@ -1,4 +1,11 @@
 name: ArenaHunt
-version: '0.1-alpha'
+version: '${version}'
 main: com.saratoga.arenaHunt.ArenaHunt
 api-version: '1.21'
+depend:
+  - BattleArena
+softdepend:
+  - MythicMobs
+description: PVE Hunt mode addon for RoseArena - Two teams compete to kill the most mobs
+authors:
+  - Saratoga

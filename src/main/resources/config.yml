@@ -1,0 +1,32 @@
+# ArenaHunt Configuration
+
+# Wave system settings
+wave:
+  # Time between waves (examples: 30s, 1m, 90s)
+  interval: 30s
+  # Number of mobs spawned per wave
+  mobs-per-wave: 5
+  # Maximum number of mobs alive at once
+  max-active-mobs: 20
+  # Chance for a boss to spawn (0.0 - 1.0)
+  boss-chance: 0.1
+
+# Smart spawn settings (similar to SpawnTweaks)
+spawn:
+  # Minimum distance from players for mob spawns (blocks)
+  min-distance: 10.0
+  # Maximum distance from players for mob spawns (blocks)
+  max-distance: 20.0
+  # Whether to check line of sight when spawning
+  check-line-of-sight: true
+  # Field of view angle for line of sight check (degrees)
+  line-of-sight-angle: 90.0
+
+# Point values for kills
+scoring:
+  # Points for killing a common mob
+  common-kill: 1
+  # Points for killing a rare mob
+  rare-kill: 3
+  # Points for killing a boss mob
+  boss-kill: 10

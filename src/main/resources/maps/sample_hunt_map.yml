@@ -1,0 +1,98 @@
+# Sample Hunt Map Configuration
+# Copy this file to plugins/BattleArena/maps/hunt/<mapname>.yml
+# and customize for your map
+
+name: sample_hunt_map
+arena: Hunt
+type: static
+world: world
+
+# Map boundaries
+bounds:
+  min-x: 0
+  min-y: 0
+  min-z: 0
+  max-x: 100
+  max-y: 64
+  max-z: 100
+
+# Player spawn points
+spawns:
+  waitroom:
+    x: 50.5
+    y: 64.0
+    z: 50.5
+    yaw: 0
+    pitch: 0
+  spectator:
+    x: 50.5
+    y: 70.0
+    z: 50.5
+    yaw: 0
+    pitch: 45
+  team-spawns:
+    Red:
+      spawns:
+        - x: 30.5
+          y: 64.0
+          z: 50.5
+          yaw: 90
+          pitch: 0
+    Blue:
+      spawns:
+        - x: 70.5
+          y: 64.0
+          z: 50.5
+          yaw: -90
+          pitch: 0
+
+# ============================================
+# MOB SPAWN CONFIGURATION (Required for Hunt)
+# ============================================
+
+# Mob spawn positions - where mobs will spawn
+mob-spawns:
+  positions:
+    - x: 50.5
+      y: 64.0
+      z: 30.5
+      yaw: 0
+      pitch: 0
+    - x: 50.5
+      y: 64.0
+      z: 70.5
+      yaw: 180
+      pitch: 0
+    - x: 25.5
+      y: 64.0
+      z: 50.5
+      yaw: 90
+      pitch: 0
+    - x: 75.5
+      y: 64.0
+      z: 50.5
+      yaw: -90
+      pitch: 0
+
+# Mob pool - which mobs can spawn
+# Use MythicMobs mob IDs for MythicMobs, or vanilla mob names as fallback
+mob-pool:
+  # Common mobs (high spawn rate)
+  common:
+    - "SkeletonKing"      # MythicMobs example
+    - "ZOMBIE"            # Vanilla fallback
+    - "SKELETON"          # Vanilla fallback
+  # Rare mobs (medium spawn rate, ~20% chance after boss check)
+  rare:
+    - "StatikE"           # MythicMobs example
+    - "WITHER_SKELETON"   # Vanilla fallback
+  # Boss mobs (low spawn rate, controlled by boss-chance in config.yml)
+  boss:
+    - "StatikF"           # MythicMobs example
+    - "WARDEN"            # Vanilla fallback (be careful!)
+
+# Optional: Per-map wave configuration overrides
+# wave-config:
+#   interval: "20s"      # Override global wave interval
+#   mobs-per-wave: 8     # Override mobs per wave  
+#   boss-chance: 0.15    # Override boss spawn chance
